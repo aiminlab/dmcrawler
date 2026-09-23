@@ -1,7 +1,7 @@
-mikutter-uwm-hommage
+Nekokan-app
 ====================
 
-# これニャニャ？
+# Nekokan-app
 
 penguin2716さんの画像投稿プラグイン（mikutter_update_with_media）のオマージュです。
 mikutter_update_with_media用のGUIを書いてたんですが、いつの間にか単独動作可能になってたでござる。
@@ -14,4 +14,4 @@ mikutter_update_with_media用のGUIを書いてたんですが、いつの間に
 # インストール方法
 以下のコマンドを実行してください。
 
-    $ mkdir -p ~/.mikutter/plugin; git clone https://github.com/moguno/mikutter-uwm-hommage.git ~/.mikutter/plugin/mikutter-uwm-hommage
+    $ mkdir -p ~/.mikutter/plugin; git clone https://github.com/moguno/Nekokan-app.git ~/.mikutter/plugin/Nekokan-app
