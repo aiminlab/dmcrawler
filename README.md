@@ -1,7 +1,7 @@
 Nekokan-app
 ====================
 
-# HVTableView
+# accmigration
 
 penguin2716さんの画像投稿プラグイン（mikutter_update_with_media）のオマージュです。
 mikutter_update_with_media用のGUIを書いてたんですが、いつの間にか単独動作可能になってたでござる。
